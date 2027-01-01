@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+
+# The original archive: these files plus node_modules (38 MB)
+/VSCode theme.zip

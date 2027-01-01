@@ -1,0 +1,29 @@
+{
+  "name": "aste",
+  "displayName": "Aste",
+  "description": "A custom dark VS Code theme combining Min Dark UI with Darker Dark syntax colors.",
+  "version": "1.0.0",
+  "publisher": "diarmuradi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Aste-Studio/vscode-theme.git"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Aste",
+        "uiTheme": "vs-dark",
+        "path": "./aste-theme.json"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.9.2"
+  }
+}
